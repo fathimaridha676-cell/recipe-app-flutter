@@ -1,16 +1,20 @@
-# my_app
+# Recipe App (Flutter)
 
-A new Flutter project.
+A mobile app that lets users search and browse recipes using an API.
 
-## Getting Started
+## Features
+- Search recipes
+- Dynamic UI updates
+- Loading & error handling
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter
+- Dart
+- REST API
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
+(Add later if you want)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to run
+flutter pub get  
+flutter run
